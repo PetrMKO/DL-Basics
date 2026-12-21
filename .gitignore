@@ -1,0 +1,5 @@
+requirements.txt
+models
+data
+.venv
+.idea
